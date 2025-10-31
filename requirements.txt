@@ -1,0 +1,12 @@
+streamlit 
+transformers
+torch
+langchain
+sentence-transformers
+pypdf
+faiss-cpu
+langchain_google_genai 
+google.generativeai
+dotenv
+tiktoken
+
